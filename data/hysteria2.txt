@@ -1,2 +1,0 @@
-hysteria2://5msde2j7ysoafgee@matchmaking.metsima.com:52029?alpn=h3&fp=chrome&obfs=salamander&obfs-password=5wlcn3lho0wm4vvo&security=tls&sni=matchmaking.metsima.com#%F0%9F%87%AE%F0%9F%87%B7%20Iran
-hysteria2://c4b2dcee-fcc5-40dd-b003-a95bff93206f@de2.wgzone.ir:443?security=tls&obfs=salamander&obfs-password=836a4891b06889a00d0aa5982703b95acc59d6a8&insecure=0&sni=hy2.wgzone.ir#%F0%9F%87%AE%F0%9F%87%B7%20Iran

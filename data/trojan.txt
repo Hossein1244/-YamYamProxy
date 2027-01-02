@@ -1,1 +1,2 @@
-trojan://mitivpn@www.deepseek.lifestyle:443?path=%2F45763%2Fmitivpn&security=tls&alpn=h3%2Ch2%2Chttp%2F1.1&insecure=0&host=www.deepseek.lifestyle&fp=chrome&type=ws&allowInsecure=0&sni=www.deepseek.lifestyle#%F0%9F%87%BA%F0%9F%87%B8%20United%20States
+trojan://RLjzvEoGuP@94.182.155.11:8080?security=none&type=tcp&headerType=none#%F0%9F%87%AE%F0%9F%87%B7%20Iran
+trojan://mitivpn@www.deepseek.lifestyle:443?path=%2F45763%2Fmitivpn&security=tls&alpn=h3%2Ch2%2Chttp%2F1.1&host=www.deepseek.lifestyle&fp=chrome&type=ws&sni=www.deepseek.lifestyle#%F0%9F%87%BA%F0%9F%87%B8%20United%20States
